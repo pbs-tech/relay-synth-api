@@ -21,7 +21,7 @@
   "dependencies": {
     "@aws-sdk/client-dynamodb": "^3.1189.0",
     "@aws-sdk/lib-dynamodb": "^3.1189.0",
-    "hono": "^4.13.23"
+    "hono": "^5.0.1"
   },
   "devDependencies": {
     "@hono/node-server": "^2.1.11",
