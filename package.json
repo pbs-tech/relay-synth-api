@@ -24,8 +24,8 @@
     "hono": "^4.13.23"
   },
   "devDependencies": {
-    "@hono/node-server": "^2.1.13",
-    "@types/aws-lambda": "^8.10.165",
+    "@hono/node-server": "^2.2.0",
+    "@types/aws-lambda": "^8.10.166",
     "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^5.1.2",
     "aws-sdk-client-mock": "^4.1.0",
